@@ -66,6 +66,15 @@ Preview the production build locally:
 npm run preview
 ```
 
+## GitHub Pages Deployment
+
+GitHub Pages is deployed from the Vite production build by `.github/workflows/deploy-pages.yml`.
+In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+The published project URL is `https://suraj-salihu.github.io/suraj_salihu/`.
+
+The optional `soorajsalihu.com` custom domain is not configured in DNS. Add the required DNS
+records at the domain provider before using it; otherwise, keep the default GitHub Pages URL.
+
 ---
 
 ## Environment Variables
