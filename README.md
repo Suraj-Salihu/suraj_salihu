@@ -71,6 +71,8 @@ npm run preview
 GitHub Pages is deployed from the Vite production build by `.github/workflows/deploy-pages.yml`.
 In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
 The published project URL is `https://suraj-salihu.github.io/suraj_salihu/`.
+Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` under **Settings → Secrets and variables → Actions**
+so the production build can access Supabase. Use the values from your local `.env` file; do not commit `.env`.
 
 The optional `soorajsalihu.com` custom domain is not configured in DNS. Add the required DNS
 records at the domain provider before using it; otherwise, keep the default GitHub Pages URL.
